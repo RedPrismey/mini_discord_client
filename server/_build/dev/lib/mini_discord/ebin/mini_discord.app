@@ -1,0 +1,1 @@
+{application,mini_discord,[{modules,['Elixir.MiniDiscord','Elixir.MiniDiscord.ChatServer','Elixir.MiniDiscord.ClientHandler','Elixir.MiniDiscord.Salon']},{optional_applications,[]},{applications,[kernel,stdlib,elixir,logger]},{description,"mini_discord"},{registered,[]},{vsn,"0.1.0"},{mod,{'Elixir.MiniDiscord',[]}}]}.
